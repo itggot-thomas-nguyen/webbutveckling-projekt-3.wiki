@@ -16,4 +16,14 @@ Vilka problem hade jag idag?
 Jag stulade med att kunna scrolla åt sidan. Ett lite force full sätt att fixa det är att ha en regel som säger att absoluta max för vara 100%
 
 Vad ska jag göra tills nästa gång?
-Jag ska fixa lite materiel icons. och sedan convertera till Desktop-
+Jag ska fixa lite materiel icons. och sedan convertera till Desktop.
+
+21 mars 2019
+Vad har jag gjort idag?
+Idag har jag konverterat min mobile verision till desktop. När jag såg att desktopen var tom så lade jag till lite fler classer för att fylla den med fler klasser, men jag ville bara ha fler klasser på desktop verisionen så vad jag gjorde var att lägga till en extra klass på desktop verisionen kallas "pc". Pc är "displayed: none;" på mobile med sedan visuel i desktop. Gjorde också så att min sidemenu är synbar i desktop genom att ändra på min grid. Har också gjort en liten boll för mobile som är längst ner till höger så man kan i framtiden öppna en slide in meny. Har justerat storlekar och dylikt så att allt ser bra ut i desktop.
+
+Vilka problem hade jag?
+Jag hade slight problem med att lägga till de nya klasserna i desktop eftersom jag använde "Display: Grid;" för att visa den istället för "Display: Block;". Layouten för mina lådor blev lite messed up vilket tog mig ett tag att förstå.
+
+Vad ska jag göra till nästa gång?
+Jag ska forstätta konvertera mina mobile versions till desktop och även lägga till material icons och förhoppningsvis javascript funktioner.
