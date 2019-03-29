@@ -27,3 +27,9 @@ Jag hade slight problem med att lägga till de nya klasserna i desktop eftersom 
 
 Vad ska jag göra till nästa gång?
 Jag ska forstätta konvertera mina mobile versions till desktop och även lägga till material icons och förhoppningsvis javascript funktioner.
+
+29 mars 2019 Vad har jag gjort idag?
+Idag har jag konverterat och optimerat desktop och länkat alla sidor till varandra. Har fixat hover effekter och style:at en hel del. Har även lärt mig hur man får en hover effekt påverka en annan div som inte är klassen man hover:a över. Hade mycket strull med att få sidemenyn att vara synligt och dylikt eftersom jag hade tänkt fel gällande grid area. Jag har fixat transition för hover effekterna för att få det vara mer stilligt. Har också jätt många klasser skuggor för att ge sidan lite mer djup. Har även fixat fonter och font storlek och provade font-weight. 
+
+Vilka problem hade jag?
+Som sagt hade jag problem med grid area, och problemet var mest logik fel från mig och inte ett syntax. Annars hade jag inte för mycket fel, det var för det mesta bara tidskrävande, vilket var ett problem. Borde spendera mer tid på webutveckling. Nästa gång ska jag definitvt ta med javascript eftersom det var något som jag inte hade med alls i denna sida pga av brist på tid som jag inte spenderade. 
